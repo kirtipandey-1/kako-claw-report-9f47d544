@@ -456,6 +456,8 @@ section{margin-top:44px}
 @media print{.wd,.dip{break-inside:avoid}}
 .picker{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 @media screen and (max-width:600px){.videos{grid-template-columns:1fr 1fr;gap:10px}.video figcaption{padding:10px}.video h3{font-size:13px}.video a{font-size:13px}}
+.video .print-poster{display:none}
+@media print{.video .print-poster{display:block;width:100%;aspect-ratio:9/16;object-fit:cover}.videos{grid-template-columns:repeat(6,1fr)!important;gap:8px}.video figcaption{padding:6px}.video a{font-size:11px}}
 </style></head>
 <body>
 
