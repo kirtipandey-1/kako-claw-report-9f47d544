@@ -459,6 +459,49 @@ section{margin-top:44px}
 .video .print-poster{display:none}
 @media print{.video .print-poster{display:block;width:100%;aspect-ratio:9/16;object-fit:cover}.videos{grid-template-columns:repeat(6,1fr)!important;gap:8px}.video figcaption{padding:6px}.video a{font-size:11px}}
 @media print{section[aria-labelledby^="sec-"]{break-inside:avoid}}
+
+/* thumbs and comments */
+.lead{margin:0 0 16px;font-size:15.5px;color:var(--ink-2);max-width:68ch}
+#fb-status{margin-left:auto;font-weight:700;color:var(--ink-2)}
+.fb-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fb-row button,.fb-open{min-height:44px;font:700 14px "Libre Franklin",system-ui,sans-serif;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.fb-row button{display:flex;align-items:center;justify-content:center;gap:7px}
+.fb-row svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.fb-row [data-vote=down] svg{transform:rotate(180deg)}
+.fb-row [data-vote=up][aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.fb-row [data-vote=down][aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.fb-open{width:100%;margin-top:8px}
+.fb-row button:hover,.fb-open:hover{border-color:var(--ink-3)}
+.fb-row button:focus-visible,.fb-open:focus-visible,#fb-dialog button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.video .fb-note{margin:8px 0 0;color:var(--red);font-weight:600}
+.video .fb-note:empty{display:none}
+.fb-comments{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px;font-size:13.5px;line-height:1.45;color:var(--ink-2);overflow-wrap:anywhere;white-space:pre-line}
+.fb-comments:empty{display:none}
+.fb-comments strong{color:var(--ink)}
+.video .dl{display:inline-block;margin-top:12px;font-size:13px}
+#fb-dialog{width:min(440px,calc(100vw - 32px));border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--surface);color:var(--ink)}
+#fb-dialog::backdrop{background:rgba(10,20,30,.6)}
+#fb-dialog h3{margin:0 0 14px;font-size:18px}
+#fb-dialog label{display:block;font-size:13.5px;font-weight:700;margin-bottom:12px}
+#fb-dialog input,#fb-dialog textarea{display:block;width:100%;margin-top:5px;padding:10px 12px;font:500 16px "Libre Franklin",system-ui,sans-serif;color:var(--ink);background:var(--surface-2);border:1px solid var(--line);border-radius:8px}
+#fb-dialog textarea{min-height:110px;resize:vertical}
+.fb-error{margin:0 0 10px;color:var(--red);font-size:14px;font-weight:600}
+.fb-error:empty{display:none}
+.fb-actions{display:flex;gap:10px;justify-content:flex-end}
+.fb-actions button{min-height:44px;padding:0 18px;border-radius:8px;font:700 14px "Libre Franklin",system-ui,sans-serif;cursor:pointer;border:1px solid var(--line);background:none;color:var(--ink)}
+.fb-actions [type=submit]{background:var(--amber);border-color:var(--amber);color:#1c1503}
+.fb-actions [disabled]{opacity:.6}
+@media (max-width:600px){#fb-status{margin-left:0;width:100%}}
+@media (prefers-color-scheme:dark){.video .fb-note,.fb-error{color:#ff9a8a}}
+@media print{.fb-row,.fb-open,#fb-status,#fb-dialog,.fb-note{display:none!important}}
+
+.feature{display:grid;grid-template-columns:300px 1fr;gap:28px;align-items:center}
+.feature video,.feature .print-poster{display:block;width:100%;aspect-ratio:3/4;border-radius:8px;background:#0e2233}
+.feature .print-poster{display:none}
+.feature p{margin:0 0 12px;font-size:15.5px;color:var(--ink-2);max-width:52ch}
+.feature p strong{color:var(--ink)}
+@media screen and (max-width:700px){.feature{grid-template-columns:1fr;gap:18px}}
+@media print{.feature video{display:none}.feature .print-poster{display:block}.feature{grid-template-columns:200px 1fr;break-inside:avoid}}
 </style></head>
 <body>
 
@@ -473,7 +516,7 @@ section{margin-top:44px}
           <div class="bsub">@kakoclaw</div>
         </div>
       </div>
-      <div class="picker"><select aria-label="Choose a report" onchange="location.href=this.value"><option value="../2026-12-week-3/">December: Week 3</option><option value="../2026-12-week-2/">December: Week 2</option><option value="../2026-12-week-1/" selected>December: Week 1</option><option value="../2026-11/">November 2026</option></select><button type="button" id="save-pdf">Save as PDF</button></div>
+      <div class="picker"><select aria-label="Choose a report" onchange="location.href=this.value"><option value="../2026-12-week-4/">December: Week 4</option><option value="../2026-12-week-3/">December: Week 3</option><option value="../2026-12-week-2/">December: Week 2</option><option value="../2026-12-week-1/" selected>December: Week 1</option><option value="../2026-11/">November 2026</option></select><button type="button" id="save-pdf">Save as PDF</button></div>
     </div>
 
     <h1>December, week 1: <span class="hl">building a backlog</span></h1>
